@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-30T01:45:57.923773+00:00",
+  "run_at": "2026-12-30T08:43:54.030102+00:00",
   "gemini_keys_configured": 1,
   "attempted": 6,
   "succeeded": 0,
@@ -9,72 +9,72 @@
       "code": 404,
       "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API",
       "type": "gemini_api_error",
-      "ts": "2026-12-30T01:45:06.137719+00:00"
+      "ts": "2026-12-30T08:43:00.870075+00:00"
     },
     {
       "company": "DXBStart",
       "type": "enrich_no_contact_data",
-      "ts": "2026-12-30T01:45:06.138018+00:00"
+      "ts": "2026-12-30T08:43:00.870551+00:00"
     },
     {
       "company": "IRIS STAR Technologies",
       "code": 404,
       "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API",
       "type": "gemini_api_error",
-      "ts": "2026-12-30T01:45:14.795988+00:00"
+      "ts": "2026-12-30T08:43:09.908213+00:00"
     },
     {
       "company": "IRIS STAR Technologies",
       "type": "enrich_no_contact_data",
-      "ts": "2026-12-30T01:45:14.796287+00:00"
+      "ts": "2026-12-30T08:43:09.908601+00:00"
     },
     {
-      "company": "Essential Dubai Guide",
+      "company": "El SITATIR",
       "code": 404,
       "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API",
       "type": "gemini_api_error",
-      "ts": "2026-12-30T01:45:23.928050+00:00"
+      "ts": "2026-12-30T08:43:18.484137+00:00"
     },
     {
-      "company": "Essential Dubai Guide",
+      "company": "El SITATIR",
       "type": "enrich_no_contact_data",
-      "ts": "2026-12-30T01:45:23.928343+00:00"
+      "ts": "2026-12-30T08:43:18.484634+00:00"
     },
     {
       "company": "Glydways",
       "code": 404,
       "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API",
       "type": "gemini_api_error",
-      "ts": "2026-12-30T01:45:32.598489+00:00"
+      "ts": "2026-12-30T08:43:27.968489+00:00"
     },
     {
       "company": "Glydways",
       "type": "enrich_no_contact_data",
-      "ts": "2026-12-30T01:45:32.598795+00:00"
+      "ts": "2026-12-30T08:43:27.969085+00:00"
     },
     {
       "company": "SaviorHire",
       "code": 404,
       "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API",
       "type": "gemini_api_error",
-      "ts": "2026-12-30T01:45:41.279500+00:00"
+      "ts": "2026-12-30T08:43:37.002901+00:00"
     },
     {
       "company": "SaviorHire",
       "type": "enrich_no_contact_data",
-      "ts": "2026-12-30T01:45:41.279814+00:00"
+      "ts": "2026-12-30T08:43:37.003263+00:00"
     },
     {
       "company": "Dubai Startup Ecosystem",
       "code": 404,
       "message": "This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API",
       "type": "gemini_api_error",
-      "ts": "2026-12-30T01:45:49.915152+00:00"
+      "ts": "2026-12-30T08:43:46.021276+00:00"
     },
     {
       "company": "Dubai Startup Ecosystem",
       "type": "enrich_no_contact_data",
-      "ts": "2026-12-30T01:45:49.915433+00:00"
+      "ts": "2026-12-30T08:43:46.021677+00:00"
     }
   ],
   "diagnostics_count": 12
